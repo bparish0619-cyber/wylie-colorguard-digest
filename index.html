@@ -154,7 +154,7 @@
      One tight title line, then the subtitle and the updated stamp
      sharing a single meta line, then the countdown chip. */
   header{
-    max-width:640px; width:calc(100% - 32px); margin:12px auto 2px;
+    max-width:640px; width:calc(100% - 32px); margin:12px auto 4px;
     color:#fdf8ee; padding:10px 14px 11px; text-align:center;
     border:1px solid rgba(233,209,137,.42); border-radius:16px;
     background-image:radial-gradient(460px circle at var(--mx,50%) var(--my,-20%), rgba(255,244,200,.10), transparent 65%), linear-gradient(150deg, rgba(92,26,120,.66), rgba(42,10,68,.80));
@@ -170,7 +170,7 @@
   header h1 .sp{color:#fff3c4; font-size:14px; vertical-align:3px}
   .head-meta{
     display:flex; flex-wrap:wrap; justify-content:center; align-items:baseline;
-    column-gap:8px; margin-top:3px; font-size:13px; opacity:.94;
+    column-gap:8px; margin-top:4px; font-size:13px; opacity:.94;
   }
   .head-meta .sep{color:var(--gold-bright)}
   header p{margin:0; font-size:13px}
@@ -180,18 +180,18 @@
      body from the Next Up card. Hidden unless the script can read
      a future date, so a refresh can never leave it stale. */
   .countdown{
-    display:inline-block; margin:7px 0 0; padding:3px 11px;
+    display:inline-block; margin:8px 0 0; padding:3px 11px;
     border:1px solid rgba(233,209,137,.5); border-radius:999px;
     background:rgba(20,4,34,.45); color:#f3e5bb;
     font-size:12.5px; letter-spacing:.3px;
   }
   .countdown[hidden]{display:none}
 
-  section{margin-top:26px}
+  section{margin-top:24px}
   h2{
     font-family:"Playfair Display",Georgia,serif;
     font-size:20px; letter-spacing:.6px; color:#f3e5bb;
-    margin:0 4px 10px; text-shadow:0 2px 12px rgba(0,0,0,.35);
+    margin:0 4px 12px; text-shadow:0 2px 12px rgba(0,0,0,.35);
   }
   h2 .sp{color:var(--gold-bright); font-size:14px}
   .card{
@@ -226,27 +226,27 @@
     transform-style:preserve-3d; will-change:transform;
   }
   .next .event{font-family:"Playfair Display",Georgia,serif; font-size:23px; font-weight:700; margin:0 0 2px; color:#fff}
-  .next .where{color:var(--gold-soft); margin:0 0 14px}
+  .next .where{color:var(--gold-soft); margin:0 0 16px}
   .next a{color:var(--gold-soft)}
   .facts{list-style:none; margin:0; padding:0}
   .facts li{
-    display:flex; justify-content:space-between; gap:14px;
-    padding:9px 0; border-top:1px solid rgba(233,209,137,.28);
+    display:flex; justify-content:space-between; gap:16px;
+    padding:8px 0; border-top:1px solid rgba(233,209,137,.28);
   }
   .facts li:first-child{border-top:none; padding-top:0}
   .facts .k{color:#d9c8ec}
   .facts .v{font-weight:800; text-align:right; color:#fff}
 
   ul.checks{list-style:none; margin:0; padding:0}
-  ul.checks li{padding:11px 0 11px 28px; position:relative; border-top:1px solid var(--line)}
+  ul.checks li{padding:12px 0 12px 28px; position:relative; border-top:1px solid var(--line)}
   ul.checks li:first-child{border-top:none; padding-top:0}
   ul.checks li::before{
-    content:""; position:absolute; left:2px; top:15px;
+    content:""; position:absolute; left:2px; top:16px;
     width:11px; height:11px; border:2px solid var(--gold); border-radius:3px;
     background:linear-gradient(135deg, rgba(201,162,39,.30), transparent);
   }
   ul.soon{list-style:none; margin:0; padding:0}
-  ul.soon li{display:flex; gap:14px; padding:10px 0; border-top:1px solid var(--line)}
+  ul.soon li{display:flex; gap:16px; padding:12px 0; border-top:1px solid var(--line)}
   ul.soon li:first-child{border-top:none; padding-top:0}
   /* Date labels are gold pills with true black text, same as the school
      page's date pills. Keep this rule specific (ul.soon .d) so no generic
@@ -261,9 +261,9 @@
   .next b.hl{color:var(--gold-soft)}
   /* Links always sit on their own line as tappable pills,   */
   /* never woven into a sentence.                            */
-  .links{display:flex; flex-wrap:wrap; gap:8px; margin-top:9px}
+  .links{display:flex; flex-wrap:wrap; gap:8px; margin-top:8px}
   .links a{
-    display:inline-block; padding:5px 13px; border:1.5px solid var(--gold);
+    display:inline-block; padding:10px 14px; border:1.5px solid var(--gold);
     border-radius:999px; color:#f0d488; font-weight:700; font-size:14px;
     text-decoration:none; background:rgba(201,162,39,.10);
     transition: background var(--dur-menu) ease, box-shadow var(--dur-menu) ease;
@@ -281,32 +281,32 @@
   footer .sp{color:var(--gold-bright)}
 
   /* Add to Home Screen (mirrors the school page) */
-  .installwrap{text-align:center; margin:30px 0 6px}
+  .installwrap{text-align:center; margin:32px 0 8px}
   .installbtn{
     background:linear-gradient(92deg, var(--gold) 0%, var(--gold-bright) 55%, var(--gold) 110%);
     color:#000000; border:none; cursor:pointer;
-    padding:13px 24px; border-radius:12px; font-size:15px; font-weight:800; letter-spacing:.2px;
+    padding:12px 24px; border-radius:12px; font-size:15px; font-weight:800; letter-spacing:.2px;
     font-family:"Nunito",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     box-shadow:0 8px 22px rgba(201,162,39,.40);
     transition: transform var(--dur-small) var(--ease-out-strong), box-shadow var(--dur-small) ease;
   }
-  .installbtn:hover{transform:translateY(-2px) scale(1.02); box-shadow:0 12px 28px rgba(232,179,60,.55)}
+  .installbtn:hover{box-shadow:0 12px 28px rgba(232,179,60,.55)}
   .installbtn:active{transform:scale(.97)}
   .ioshelp{
     max-width:430px; margin:14px auto 0; text-align:left;
     background-image:radial-gradient(460px circle at var(--mx,50%) var(--my,-20%), rgba(255,244,200,.09), transparent 65%), linear-gradient(160deg, rgba(64,20,92,.55), rgba(30,8,48,.68));
-    border:1px solid var(--glass-line); border-radius:16px; padding:14px 16px;
+    border:1px solid var(--glass-line); border-radius:16px; padding:16px;
     backdrop-filter: blur(22px) saturate(1.45); -webkit-backdrop-filter: blur(22px) saturate(1.45);
     box-shadow:inset 0 1px 0 rgba(255,244,200,.14), 0 14px 34px rgba(0,0,0,.38);
   }
-  .ioshelp strong{display:block; color:#fdf6dd; font-size:14px; margin-bottom:6px}
+  .ioshelp strong{display:block; color:#fdf6dd; font-size:14px; margin-bottom:8px}
   .ioshelp span{display:block; color:var(--ink); font-size:13.5px; margin-top:4px}
-  .ioshelp span.dim{color:var(--muted); font-size:12.5px; margin-top:10px}
+  .ioshelp span.dim{color:var(--muted); font-size:12.5px; margin-top:12px}
 
   /* Scroll reveal: the UI script tags each section .reveal and adds .in
      as it enters the viewport. Content stays visible if JS never runs,
      because the hidden state only exists once the script adds the class. */
-  .reveal{opacity:0; transform:translateY(18px); filter:blur(6px); transition:opacity .7s var(--ease-out-strong), transform .7s var(--ease-out-strong), filter .7s var(--ease-out-strong)}
+  .reveal{opacity:0; transform:translateY(16px); filter:blur(6px); transition:opacity .7s var(--ease-out-strong), transform .7s var(--ease-out-strong), filter .7s var(--ease-out-strong)}
   .reveal.in{opacity:1; transform:none; filter:blur(0)}
 
   /* Responsive layout (added Nov 5, 2026 at Brandon's request):
@@ -329,7 +329,7 @@
     .facts li{flex-direction:column; gap:2px}
     .facts .v{text-align:left}
     ul.soon .d{flex-basis:80px; font-size:12px}
-    .card{padding:15px}
+    .card{padding:16px}
   }
   @media (prefers-reduced-motion: reduce){
     .reveal{opacity:1; transform:none; filter:none; transition:none}
@@ -354,13 +354,13 @@
   #sidebar, #dock{display:none}
   .side-brand{
     font-family:"Playfair Display",Georgia,serif; font-size:19px;
-    letter-spacing:.4px; color:#f0d488; padding:2px 6px 4px;
+    letter-spacing:.4px; color:#f0d488; padding:4px 8px;
   }
   .side-brand .sp{color:var(--gold-bright); font-size:14px}
   .side-nav{display:flex; flex-direction:column}
   .navbtn{
     display:flex; align-items:center; width:100%; min-height:44px;
-    padding:9px 12px; margin:0 0 6px; text-align:left; cursor:pointer;
+    padding:8px 12px; margin:0 0 8px; text-align:left; cursor:pointer;
     font-family:inherit; font-size:15px; font-weight:700; color:var(--ink);
     background:rgba(201,162,39,.07); border:1px solid rgba(233,209,137,.18);
     border-radius:12px;
@@ -381,12 +381,12 @@
   .foldbtn:hover{background:rgba(201,162,39,.18)}
   .shell section.view{display:none}
   .shell section.view.active{display:block; animation:viewin var(--dur-menu) var(--ease-out-strong)}
-  @keyframes viewin{from{opacity:0; transform:translateY(6px); filter:blur(6px)} to{opacity:1; transform:none; filter:blur(0)}}
+  @keyframes viewin{from{opacity:0; transform:translateY(8px); filter:blur(6px)} to{opacity:1; transform:none; filter:blur(0)}}
   @media (min-width: 900px){
     .shell #sidebar{
-      display:flex; flex-direction:column; gap:14px;
+      display:flex; flex-direction:column; gap:16px;
       position:fixed; top:0; left:0; bottom:0; width:236px; z-index:30;
-      padding:20px 14px calc(16px + env(safe-area-inset-bottom));
+      padding:20px 16px calc(16px + env(safe-area-inset-bottom));
       background-image:radial-gradient(460px circle at var(--mx,50%) var(--my,-20%), rgba(255,244,200,.09), transparent 65%), linear-gradient(165deg, rgba(64,20,92,.62), rgba(30,8,48,.78));
       border-right:1px solid var(--glass-line);
       backdrop-filter: blur(22px) saturate(1.45); -webkit-backdrop-filter: blur(22px) saturate(1.45);
@@ -399,7 +399,7 @@
     body.nav-folded .shell-main{margin-left:68px}
     body.nav-folded .side-brand{text-align:center}
     body.nav-folded .side-brand .nl{display:none}
-    body.nav-folded .navbtn{justify-content:center; padding:9px 4px}
+    body.nav-folded .navbtn{justify-content:center; padding:8px 4px}
     body.nav-folded .navbtn .nl{display:none}
     body.nav-folded .navbtn .ns{display:inline; font-size:11.5px}
     body.nav-folded .foldbtn{align-self:center}
@@ -460,7 +460,7 @@
 
 <header>
   <h1><span class="sp">&#10022;</span> Wylie Colorguard Digest <span class="sp">&#10022;</span></h1>
-  <div class="head-meta"><span>Wylie HS Pure Gold</span><span class="sep">&middot;</span><p id="updated">Updated Sun, Dec 6, 2026 &middot; 17:00 CT</p></div>
+  <div class="head-meta"><span>Wylie HS Pure Gold</span><span class="sep">&middot;</span><p id="updated">Updated Mon, Dec 7, 2026 &middot; 05:00 CT</p></div>
   <p id="countdown" class="countdown" hidden></p>
 </header>
 
@@ -480,15 +480,13 @@
 <section class="view" data-view="next">
   <h2><span class="sp">&#10022;</span> Next Up</h2>
   <div class="card next">
-    <p class="event">NTCA Student Experience Clinic</p>
-    <p class="where">Sunday, Dec 6 &middot; Hebron HS, 4207 Plano Pkwy, Carrollton</p>
+    <p class="event">Winter Guard Parent Meeting</p>
+    <p class="where">Tuesday, Dec 8 &middot; WHS band hall</p>
     <ul class="facts">
-      <li><span class="k">Arrive and load</span><span class="v">05:00 at WHS</span></li>
-      <li><span class="k">Arrive Hebron</span><span class="v">08:30</span></li>
-      <li><span class="k">Depart</span><span class="v">17:00 &middot; Dinner stop on the way home</span></li>
-      <li><span class="k">Return</span><span class="v">ETA to WHS about 21:00</span></li>
-      <li><span class="k">Cost</span><span class="v">$20 registration &middot; Pre-register on your own</span></li>
-      <li><span class="k">Who</span><span class="v">Registered members only</span></li>
+      <li><span class="k">Time</span><span class="v">17:30 to 18:00</span></li>
+      <li><span class="k">Who</span><span class="v">Students and guardians &middot; Mandatory</span></li>
+      <li><span class="k">For</span><span class="v">All Indoor Season members</span></li>
+      <li><span class="k">Cannot attend</span><span class="v">Email the director or Angie Hervey</span></li>
     </ul>
   </div>
 </section>
@@ -497,7 +495,6 @@
   <h2><span class="sp">&#10022;</span> Need to Know Now</h2>
   <div class="card">
     <ul class="checks">
-      <li><b class="hl">NTCA Clinic today: return to WHS about 21:00.</b><span class="sub">Depart Hebron 17:00 &middot; Dinner stop on the way home &middot; Hebron HS, 4207 Plano Pkwy, Carrollton.</span></li>
       <li><b class="hl">Dec 7 to 11: 07:00 rehearsals Mon to Fri in the doghouse.</b><span class="sub">Rehearsals meet in the doghouse until the end of the semester.</span></li>
       <li><b class="hl">Winter Guard meeting Tue Dec 8 is mandatory for students and guardians.</b><span class="sub">17:30 to 18:00 &middot; WHS band hall &middot; For all Indoor Season members &middot; If a student or guardian cannot attend, email the director or Angie Hervey.</span></li>
       <li><b class="hl">Winter Concert Fri Dec 11: clinic in the PAC at 16:00.</b><span class="sub">Morning rehearsal 07:00 &middot; Dinner and change in the PAC 18:00 &middot; Concert 19:00 in the PAC.</span></li>
@@ -510,11 +507,11 @@
   <h2><span class="sp">&#10022;</span> Major Dates</h2>
   <div class="card">
     <ul class="soon">
-      <li><span class="d">Sun Dec 6</span><span><b class="hl">NTCA Student Experience Clinic, Hebron HS.</b> Arrive and load at WHS 05:00 &middot; Arrive Hebron 08:30 &middot; Depart 17:00 &middot; ETA to WHS about 21:00 &middot; $20 registration &middot; Registered members only.</span></li>
       <li><span class="d">Tue Dec 8</span><span><b class="hl">Winter Guard Parent Meeting, 17:30 to 18:00.</b> Mandatory for students and guardians &middot; WHS band hall.</span></li>
       <li><span class="d">Fri Dec 11</span><span><b class="hl">Christmas Concert, 19:00 in the PAC.</b> Clinic in the PAC 16:00 &middot; Dinner and change 18:00 &middot; Uniform: light blue wrap skirt, ballet pink pantyhose, white long sleeve leotard.</span></li>
       <li><span class="d">Fri Dec 18</span><span><b class="hl">Semester ends.</b></span></li>
       <li><span class="d">Thu Jan 7</span><span><b class="hl">Rehearsals move to the admin gym.</b> Next semester rehearsal location.</span></li>
+      <li><span class="d">Sat Jan 30</span><span><b class="hl">Winter Guard at Waxahachie, tentative.</b> All day &middot; No time or location posted yet.</span></li>
       <li><span class="d">Sat Mar 27</span><span><b class="hl">Golf Scramble Fundraiser, 07:00 to 12:00.</b> More details to come &middot; No location posted yet.</span></li>
     </ul>
   </div>
@@ -555,7 +552,7 @@
 
 <footer>
   <p><span class="sp">&#10022;</span> Built from the two BAND app groups below.<br>
-  Refreshed daily at 5:30 AM and 5:00 PM Central. <span class="sp">&#10022;</span></p>
+  Refreshed daily at 05:30 and 17:00 Central. <span class="sp">&#10022;</span></p>
   <div class="links"><a href="https://www.band.us/band/80889927/post">WHS Pure Gold Band</a><a href="https://www.band.us/band/96556943/post">Wylie Color Guard</a></div>
   <p style="margin-top:12px">A <strong>Northbrand Collective</strong> project &middot; <a href="https://northbrand.net" style="color:#e8b33c;text-decoration:none">northbrand.net</a></p>
 </footer>
